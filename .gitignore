@@ -1,0 +1,23 @@
+# Зависимости
+/vendor/
+composer.lock
+
+# Окружение
+.env
+.phpunit.result.cache
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker volumes
+postgres_data/
+
+# Логи
+*.log
